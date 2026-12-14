@@ -1,0 +1,7 @@
+env/
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+db_backup.sqlite3
+*.log

@@ -1,0 +1,426 @@
+/* ==========================================================
+   NGODashboard.css
+   ========================================================== */
+
+.ngo-dashboard {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+  color: #173b32;
+  box-sizing: border-box;
+}
+
+.ngo-dashboard *,
+.ngo-message * {
+  box-sizing: border-box;
+}
+
+/* ---------- Header ---------- */
+
+.ngo-dashboard .dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.ngo-dashboard .dashboard-header h1 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  margin: 0 0 6px;
+  color: #123b30;
+}
+
+.ngo-dashboard .dashboard-header p {
+  margin: 0;
+  color: #6b7a72;
+  font-size: 14px;
+}
+
+.ngo-rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  background: #fff;
+  border: 1px solid #e1eee8;
+  border-radius: 10px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.rating-star {
+  color: #f5a623;
+  font-size: 16px;
+}
+
+.ngo-rating-badge strong {
+  color: #123b30;
+}
+
+.rating-count {
+  color: #6b7a72;
+  font-size: 13px;
+}
+
+/* ---------- Tiles (compact: 2 rows of 4) ---------- */
+
+.ngo-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.ngo-stat-card {
+  background: #fff;
+  border: 1px solid #e1eee8;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.ngo-stat-card p {
+  margin: 0 0 6px;
+  color: #6b7a72;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ngo-stat-card h2 {
+  margin: 0;
+  color: #047857;
+  font-size: 24px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Sections ---------- */
+
+.ngo-dashboard-section {
+  background: #fff;
+  border: 1px solid #e1eee8;
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+
+.ngo-dashboard-section h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #174b3d;
+}
+
+.ngo-dashboard-section > h2 {
+  margin-bottom: 16px;
+}
+
+.ngo-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* ---------- Chart ---------- */
+
+.ngo-weekly-chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  align-items: end;
+  padding: 8px 0 12px;
+  border-bottom: 1px solid #e5eee9;
+}
+
+.ngo-chart-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.ngo-chart-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+}
+
+.ngo-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.ngo-bar-col em {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 700;
+  color: #315c4e;
+  font-variant-numeric: tabular-nums;
+}
+
+.ngo-chart-bar {
+  width: 22px;
+  min-height: 3px;
+  border-radius: 6px 6px 0 0;
+}
+
+.ngo-chart-bar.rescues-bar { background: #059669; }
+.ngo-chart-bar.people-bar { background: #f59e0b; }
+
+.ngo-chart-day > span {
+  font-size: 12px;
+  color: #83958d;
+  white-space: nowrap;
+}
+
+.ngo-chart-legend {
+  display: flex;
+  gap: 18px;
+  color: #6b7a72;
+  font-size: 13px;
+}
+
+.ngo-chart-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ngo-chart-legend span::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #059669;
+}
+
+.ngo-chart-legend span:last-child::before {
+  background: #f59e0b;
+}
+
+.ngo-chart-note {
+  margin: 12px 0 0;
+  color: #83958d;
+  font-size: 12px;
+}
+
+/* ---------- Two columns ---------- */
+
+.ngo-dashboard-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start; /* stops the short card stretching to the tall one */
+}
+
+.ngo-dashboard-columns .ngo-dashboard-section {
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+/* ---------- Claim status ---------- */
+
+.ngo-status-row {
+  padding: 12px 0;
+  border-bottom: 1px solid #edf3ef;
+}
+
+.ngo-status-row:last-child {
+  border-bottom: none;
+}
+
+.ngo-status-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  color: #4d6258;
+  font-size: 14px;
+}
+
+.ngo-status-top strong {
+  color: #123b30;
+  font-variant-numeric: tabular-nums;
+}
+
+.ngo-status-track {
+  height: 6px;
+  border-radius: 6px;
+  background: #edf3ef;
+  overflow: hidden;
+}
+
+.ngo-status-fill {
+  height: 100%;
+  min-width: 2px;
+  border-radius: 6px;
+  background: #059669;
+}
+
+.fill-claimed { background: #e99a37; }
+.fill-picked_up { background: #4b83c5; }
+.fill-distributed { background: #059669; }
+.fill-released { background: #9aa6a0; }
+
+/* ---------- Areas ---------- */
+
+.ngo-area-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf3ef;
+}
+
+.ngo-area-row:last-child {
+  border-bottom: none;
+}
+
+.ngo-area-row h3 {
+  margin: 0 0 3px;
+  font-size: 15px;
+  color: #174b3d;
+}
+
+.ngo-area-row span {
+  color: #6b7a72;
+  font-size: 13px;
+}
+
+.ngo-area-row strong {
+  color: #047857;
+  font-size: 14px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.ngo-toggle {
+  border: 1px solid #d8e6de;
+  background: #fff;
+  color: #106447;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ngo-toggle:hover {
+  background: #e8f5ef;
+}
+
+.ngo-empty {
+  margin: 0;
+  color: #6b7a72;
+  font-size: 14px;
+}
+
+/* ---------- Loading / error ---------- */
+
+.ngo-message {
+  max-width: 420px;
+  margin: 80px auto;
+  text-align: center;
+  color: #6b7a72;
+}
+
+.ngo-message button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #16815d;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ngo-spinner {
+  width: 34px;
+  height: 34px;
+  margin: 0 auto 12px;
+  border: 3px solid #e0eee7;
+  border-top-color: #16815d;
+  border-radius: 50%;
+  animation: ngo-spin 0.8s linear infinite;
+}
+
+.dashboard-error {
+  color: #c0392b;
+}
+
+@keyframes ngo-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 950px) {
+  .ngo-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ngo-dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngo-dashboard {
+    padding: 20px 14px 40px;
+  }
+
+  .ngo-dashboard .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ngo-dashboard .dashboard-header h1 {
+    font-size: 25px;
+  }
+
+  .ngo-stat-card h2 {
+    font-size: 20px;
+  }
+
+  .ngo-dashboard-section {
+    padding: 18px 14px;
+  }
+
+  .ngo-weekly-chart {
+    gap: 4px;
+  }
+
+  .ngo-chart-bar {
+    width: 11px;
+  }
+
+  .ngo-chart-bars {
+    gap: 3px;
+  }
+
+  .ngo-chart-day > span {
+    font-size: 10px;
+  }
+
+  .ngo-section-head {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ngo-spinner {
+    animation-duration: 2s;
+  }
+}

@@ -1,0 +1,190 @@
+.post-food-container {
+  min-height: 100vh;
+  padding: 32px 20px 48px;
+  background: #f7f9f8;
+  color: #17211d;
+  text-align: left;
+}
+
+.post-food-container * {
+  box-sizing: border-box;
+}
+
+.post-food-form {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px;
+  background: white;
+  border: 1px solid #e3e8e5;
+  border-radius: 12px;
+}
+
+.post-food-form header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #17211d;
+}
+
+.post-food-form header p {
+  margin: 4px 0 0;
+  color: #64716b;
+  font-size: 14px;
+}
+
+.post-food-form section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e3e8e5;
+}
+
+.post-food-form section h2 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  color: #186b50;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  height: 42px;
+  margin: 0;
+  padding: 0 12px;
+  background: white;
+  border: 1px solid #d5ddd9;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.field input[type="file"] {
+  height: auto;
+  padding: 9px 12px;
+  border-style: dashed;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #186b50;
+  box-shadow: 0 0 0 3px rgba(24, 107, 80, 0.15);
+}
+
+.image-preview {
+  width: 100%;
+  max-height: 220px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.restricted-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.post-food-error {
+  margin-top: 20px;
+  padding: 12px 14px;
+  background: #fdecec;
+  color: #b42318;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.submit-btn,
+.success-modal button {
+  width: 100%;
+  padding: 12px;
+  background: #186b50;
+  color: white;
+  border: 1px solid #186b50;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn {
+  margin-top: 24px;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.success-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.success-modal {
+  width: 100%;
+  max-width: 360px;
+  padding: 28px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.success-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: #e2f5e9;
+  color: #186b50;
+  font-size: 28px;
+  line-height: 52px;
+}
+
+.success-modal h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.success-modal p {
+  margin: 0 0 18px;
+  color: #64716b;
+}
+
+.success-modal .post-another-btn {
+  margin-top: 8px;
+  background: white;
+  color: #186b50;
+}
+
+@media (max-width: 600px) {
+  .post-food-form {
+    padding: 18px;
+  }
+
+  .field-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

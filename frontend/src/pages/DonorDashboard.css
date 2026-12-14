@@ -1,0 +1,573 @@
+.donor-dashboard {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 30px;
+  color: #203b30;
+  animation: ddFade 0.4s ease;
+}
+
+/* HEADER */
+
+.dd-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.dd-eyebrow {
+  color: #16845c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.dd-header h1 {
+  font-size: 27px;
+  font-weight: 750;
+  margin: 6px 0;
+  letter-spacing: -0.7px;
+  color: #173e31;
+}
+
+.dd-header p {
+  color: #8a9990;
+  font-size: 13px;
+}
+
+.dd-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 17px;
+  border-radius: 8px;
+  background: #16845c;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(22, 132, 92, 0.15);
+  transition: 0.25s ease;
+}
+
+.dd-primary-btn:hover {
+  background: #106b49;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 16px rgba(22, 132, 92, 0.2);
+}
+
+/* SUMMARY CARDS */
+
+.dd-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.dd-stat {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #eaf0eb;
+  border-radius: 12px;
+  transition: 0.25s ease;
+}
+
+.dd-stat:hover {
+  transform: translateY(-3px);
+  border-color: #c7dfd0;
+  box-shadow: 0 7px 20px rgba(35, 80, 55, 0.06);
+}
+
+.dd-stat-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 21px;
+}
+
+.dd-stat-icon.green {
+  background: #e8f6ed;
+  color: #16845c;
+}
+
+.dd-stat-icon.orange {
+  background: #fff3e4;
+  color: #dc9538;
+}
+
+.dd-stat-icon.blue {
+  background: #eaf2fc;
+  color: #568ac5;
+}
+
+.dd-stat-icon.purple {
+  background: #f2edfc;
+  color: #9871c8;
+}
+
+.dd-stat > div:last-child {
+  min-width: 0;
+}
+
+.dd-stat span {
+  display: block;
+  color: #829188;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dd-stat h2 {
+  color: #234b38;
+  font-size: 24px;
+  font-weight: 750;
+  margin: 5px 0 3px;
+  line-height: 1.1;
+}
+
+.dd-stat h2 small {
+  font-size: 12px;
+}
+
+.dd-stat > div > small {
+  color: #a2ada5;
+  font-size: 10px;
+}
+
+/* PANELS */
+
+.dd-main-grid,
+.dd-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 17px;
+  margin-bottom: 17px;
+}
+
+.dd-panel {
+  min-width: 0;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #eaf0eb;
+  border-radius: 12px;
+  transition: box-shadow 0.25s ease;
+}
+
+.dd-panel:hover {
+  box-shadow: 0 5px 18px rgba(35, 80, 55, 0.045);
+}
+
+.dd-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.dd-panel-heading h2 {
+  color: #234b38;
+  font-size: 15px;
+  font-weight: 750;
+  margin-bottom: 4px;
+}
+
+.dd-panel-heading p {
+  color: #99a69d;
+  font-size: 11px;
+}
+
+.dd-period,
+.dd-count {
+  padding: 6px 10px;
+  background: #edf7f0;
+  color: #16845c;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* CHART */
+
+.dd-legend {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.dd-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #87958c;
+  font-size: 10px;
+}
+
+.dd-legend span::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 3px;
+}
+
+.dd-listing-dot::before {
+  background: #16845c;
+}
+
+.dd-rescue-dot::before {
+  background: #eda83e;
+}
+
+.dd-chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: end;
+  min-height: 150px;
+  padding: 8px 5px 0;
+  border-bottom: 1px solid #edf1ee;
+}
+
+.dd-chart-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+
+.dd-bars {
+  height: 120px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.dd-bar {
+  width: 13px;
+  min-height: 3px;
+  border-radius: 4px 4px 0 0;
+  animation: ddGrow 0.65s ease both;
+  transition: opacity 0.2s ease;
+}
+
+.dd-bar:hover {
+  opacity: 0.7;
+}
+
+.dd-bar-listing {
+  background: #16845c;
+}
+
+.dd-bar-rescue {
+  background: #eda83e;
+}
+
+.dd-chart-day > span {
+  color: #9aa69e;
+  font-size: 10px;
+}
+
+/* STATUS */
+
+.dd-status-total {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  background: #f5faf6;
+  border-radius: 8px;
+}
+
+.dd-status-total strong {
+  color: #16845c;
+  font-size: 25px;
+}
+
+.dd-status-total span {
+  color: #8a9a90;
+  font-size: 11px;
+}
+
+.dd-status-list,
+.dd-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dd-status-info,
+.dd-category-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.dd-status-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #718278;
+  font-size: 11px;
+}
+
+.dd-status-info i {
+  width: 8px;
+  height: 8px;
+  border-radius: 3px;
+}
+
+.dd-status-info strong,
+.dd-category-info strong {
+  color: #315a46;
+  font-size: 12px;
+}
+
+.dd-progress {
+  height: 6px;
+  background: #f0f3f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.dd-progress > div {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.6s ease;
+}
+
+/* CATEGORIES */
+
+.dd-category-list {
+  gap: 18px;
+}
+
+.dd-category-info span {
+  color: #718278;
+  font-size: 12px;
+}
+
+/* NGO PARTNERS */
+
+.dd-ngo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dd-ngo-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px;
+  background: #fafcfb;
+  border: 1px solid #edf1ee;
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+.dd-ngo-item:hover {
+  background: #f1f8f3;
+  border-color: #d6e9dc;
+  transform: translateX(2px);
+}
+
+.dd-ngo-avatar {
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #e5f4e9;
+  color: #16845c;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.dd-ngo-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dd-ngo-info strong {
+  color: #315440;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.dd-ngo-info span,
+.dd-ngo-people span {
+  color: #9aa69e;
+  font-size: 10px;
+}
+
+.dd-ngo-people {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.dd-ngo-people strong {
+  color: #16845c;
+  font-size: 15px;
+}
+
+.dd-empty {
+  padding: 22px 10px;
+  color: #98a49c;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* FOOTER */
+
+.dd-footer-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 15px;
+  background: #f1f8f3;
+  border: 1px solid #e3efe6;
+  border-radius: 9px;
+  color: #638171;
+  font-size: 11px;
+  text-align: center;
+}
+
+.dd-footer-note span {
+  font-size: 15px;
+}
+
+/* LOADING AND ERROR */
+
+.donor-loading {
+  padding: 70px 20px;
+  text-align: center;
+  color: #16845c;
+  font-size: 13px;
+}
+
+.dashboard-error {
+  padding: 25px;
+  color: #dc2626;
+  text-align: center;
+}
+
+/* ANIMATIONS */
+
+@keyframes ddFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ddGrow {
+  from {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+
+  to {
+    transform: scaleY(1);
+    transform-origin: bottom;
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .dd-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dd-main-grid,
+  .dd-bottom-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .donor-dashboard {
+    padding: 20px 15px;
+  }
+
+  .dd-main-grid,
+  .dd-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dd-header h1 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dd-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dd-stats {
+    gap: 9px;
+  }
+
+  .dd-stat {
+    padding: 12px 10px;
+    gap: 9px;
+  }
+
+  .dd-stat-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 17px;
+  }
+
+  .dd-stat h2 {
+    font-size: 20px;
+  }
+
+  .dd-stat span {
+    font-size: 10px;
+  }
+
+  .dd-stat > div > small {
+    font-size: 9px;
+  }
+
+  .dd-panel {
+    padding: 15px;
+  }
+
+  .dd-bar {
+    width: 10px;
+  }
+
+  .dd-footer-note {
+    line-height: 1.6;
+  }
+}

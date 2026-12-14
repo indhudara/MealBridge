@@ -1,0 +1,449 @@
+.ngo-claims-container {
+  min-height: 100vh;
+  padding: 32px max(20px, calc((100% - 1248px) / 2)) 48px;
+  background: #f7f9f8;
+  color: #17211d;
+  text-align: left;
+}
+
+.ngo-claims-container * {
+  box-sizing: border-box;
+}
+
+.ngo-claims-header {
+  margin-bottom: 24px;
+}
+
+.ngo-claims-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #17211d;
+}
+
+.ngo-claims-header p {
+  margin: 4px 0 0;
+  color: #64716b;
+}
+
+/* STATUS FILTERS */
+
+.claims-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+  border-bottom: 1px solid #e1e8e4;
+  padding-bottom: 14px;
+}
+
+.claims-filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 17px;
+  border: 1px solid #dce7e1;
+  border-radius: 25px;
+  background: #fff;
+  color: #52645b;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.claims-filter-btn span {
+  min-width: 22px;
+  padding: 3px 6px;
+  border-radius: 20px;
+  background: #edf3ef;
+  color: #52645b;
+  font-size: 12px;
+  text-align: center;
+}
+
+.claims-filter-btn:hover {
+  border-color: #167a58;
+  color: #167a58;
+  transform: translateY(-2px);
+}
+
+.claims-filter-btn.active {
+  background: #167a58;
+  border-color: #167a58;
+  color: #fff;
+}
+
+.claims-filter-btn.active span {
+  background: #fff;
+  color: #167a58;
+}
+
+.claims-filter-btn:focus-visible {
+  outline: 2px solid #167a58;
+  outline-offset: 3px;
+}
+
+/* SEARCH AND FILTERS */
+
+.claims-search-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e1e8e4;
+  border-radius: 12px;
+}
+
+.claims-search-filters input {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #dce7e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #203b30;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.claims-search-filters input:focus {
+  outline: none;
+  border-color: #167a58;
+  box-shadow: 0 0 0 3px rgba(22, 122, 88, 0.1);
+}
+
+.claims-search-filters > input {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.claims-date-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.claims-date-filter label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #52645b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.claims-date-filter input {
+  width: 155px;
+}
+
+.claims-clear-btn {
+  min-height: 44px;
+  padding: 10px 15px;
+  border: 1px solid #167a58;
+  border-radius: 8px;
+  background: #fff;
+  color: #167a58;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.claims-clear-btn:hover {
+  background: #167a58;
+  color: #fff;
+}
+
+/* CLAIM CARDS */
+
+.claims-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 16px;
+}
+
+.claim-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e3e8e5;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.claim-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(23, 33, 29, 0.07);
+}
+
+.claim-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.claim-card h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #17211d;
+  overflow-wrap: anywhere;
+}
+
+.claim-source {
+  margin: 4px 0 14px;
+  color: #64716b;
+  font-size: 13px;
+}
+
+.claim-status {
+  flex-shrink: 0;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: #eef1f0;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.claim-status.claimed {
+  background: #fff4e0;
+  color: #92500a;
+}
+
+.claim-status.picked_up {
+  background: #e7f0fd;
+  color: #1d4f91;
+}
+
+.claim-status.distributed {
+  background: #e2f5e9;
+  color: #11523d;
+}
+
+.claim-status.released {
+  background: #f0eafa;
+  color: #6842a0;
+}
+
+.pickup-code {
+  margin-bottom: 14px;
+  padding: 12px;
+  background: #eef4f1;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.pickup-code span {
+  display: block;
+  color: #64716b;
+  font-size: 12px;
+}
+
+.pickup-code strong {
+  color: #186b50;
+  font-size: 34px;
+  letter-spacing: 8px;
+}
+
+.claim-facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 16px;
+  margin: 0 0 16px;
+  font-size: 13px;
+}
+
+.claim-facts dt {
+  color: #64716b;
+}
+
+.claim-facts dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.claim-details-btn {
+  display: block;
+  margin-top: auto;
+  padding: 10px;
+  background: #186b50;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.claim-details-btn:hover {
+  background: #10563e;
+}
+
+/* PAGINATION */
+
+.claims-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.claims-pagination button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #167a58;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.claims-pagination button:not(:disabled):hover {
+  background: #10563e;
+}
+
+.claims-pagination button:disabled {
+  background: #cbd5d0;
+  cursor: not-allowed;
+}
+
+.claims-pagination span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #203b30;
+}
+
+/* MESSAGES */
+
+.claims-message {
+  padding: 40px 0;
+  color: #64716b;
+  text-align: center;
+}
+
+.claims-error {
+  color: #b42318;
+}
+
+.claims-error button {
+  padding: 8px 18px;
+  background: #fff;
+  border: 1px solid #b42318;
+  border-radius: 8px;
+  color: #b42318;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .ngo-claims-container {
+    padding: 28px 24px 40px;
+  }
+
+  .claims-search-filters > input {
+    flex: 1 1 calc(50% - 12px);
+  }
+
+  .claims-date-filter {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngo-claims-container {
+    padding: 22px 15px 35px;
+  }
+
+  .ngo-claims-header h1 {
+    font-size: 24px;
+  }
+
+  .claims-filter-tabs {
+    gap: 8px;
+    margin: 20px 0;
+  }
+
+  .claims-filter-btn {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .claims-search-filters {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .claims-search-filters > input {
+    width: 100%;
+    flex: none;
+  }
+
+  .claims-date-filter {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .claims-date-filter label {
+    min-width: 0;
+  }
+
+  .claims-date-filter input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .claims-clear-btn {
+    width: 100%;
+  }
+
+  .claims-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .claim-card {
+    padding: 16px;
+  }
+
+  .claims-pagination {
+    gap: 12px;
+  }
+
+  .claims-pagination button {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+
+  .claims-pagination span {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .claims-filter-btn {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .claim-card-header {
+    flex-wrap: wrap;
+  }
+
+  .pickup-code strong {
+    font-size: 29px;
+  }
+}

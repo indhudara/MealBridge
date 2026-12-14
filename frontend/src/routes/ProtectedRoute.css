@@ -1,0 +1,28 @@
+.route-message {
+  max-width: 460px;
+  margin: 80px auto;
+  padding: 0 16px;
+  text-align: center;
+  color: #1f2d26;
+}
+
+.route-message h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.route-message p {
+  margin: 0 0 16px;
+  color: #6b7a72;
+  line-height: 1.5;
+}
+
+.route-message a {
+  color: #106447;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.route-message a:hover {
+  text-decoration: underline;
+}
