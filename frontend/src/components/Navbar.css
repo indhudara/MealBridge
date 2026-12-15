@@ -94,17 +94,28 @@
   display: flex;
   align-items: center;
   gap: 9px;
+
+  transition: all 0.3s ease;
 }
 
+
 .profile-avatar {
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
   display: grid;
   place-items: center;
-  background: #e7f2eb;
-  color: #176b50;
+  background: linear-gradient(135deg, #d1fae5, #99f6e4);
+  color: #067151;
+  border: 1px solid #a7f3d0;
   border-radius: 50%;
   font-weight: 700;
+  transition: all 0.3s ease;
+}
+.profile-link:hover .profile-avatar {
+  background: linear-gradient(135deg, #059669, #0f766e);
+  color: white;
+  transform: scale(1.08) rotate(-2deg);
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
 }
 
 .profile-info {

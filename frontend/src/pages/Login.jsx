@@ -64,7 +64,9 @@ function Login() {
       const requiredRole = from ? getRequiredRole(from) : null;
 
       const destination =
-        from && (!requiredRole || requiredRole === loggedInUser.user_type)
+        from &&
+        from !== "/profile" &&
+        (!requiredRole || requiredRole === loggedInUser.user_type)
           ? from
           : homeFor(loggedInUser.user_type);
 

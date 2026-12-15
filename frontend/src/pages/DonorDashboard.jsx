@@ -56,12 +56,12 @@ function DonorDashboard() {
   );
 
   const colors = [
-    "#16845c",
-    "#e6a23c",
-    "#568ac5",
-    "#9871c8",
-    "#e47777",
-  ];
+  "#6366f1",
+  "#0891b2",
+  "#8b5cf6",
+  "#0f766e",
+  "#e879a0",
+];
 
   return (
     <main className="donor-dashboard">
